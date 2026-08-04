@@ -60,4 +60,4 @@ project folder.
 
 ## 👨‍💻 Author
 
-  Bharath R
+  Krithik Raj R
